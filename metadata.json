@@ -1,0 +1,6 @@
+{
+  "name": "PlanUP",
+  "description": "Automatically convert 2D floor plans into interactive 3D models with AI-powered analysis and Three.js visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

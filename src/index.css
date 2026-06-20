@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#f5f2ed] text-gray-900;
+    overflow-x: hidden;
+  }
+}
+
+canvas {
+  touch-action: none;
+}
+
